@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Apollo</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Audiowide&display=swap" rel="stylesheet">
+  <link rel="shortcut icon" href="./assets/images/favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="brand-group">
+      <h1 id="title">The 🥁 Apollo</h1>
+      <p class="tagline">Tap the beat, beat the challenge.</p>
+    </div>
+  </header>
+
+  <main id="main">
+    <button id="start-challenge" class="challenge-btn">Start Challenge</button>
+    <div id="challenge-status"></div>
+
+    <div id="info-panel">
+      <div id="instructions">
+        <strong>How to Play:</strong> Click or press the keys to play drums.
+        In Challenge Mode, repeat the sequence after watching!
+      </div>
+      <div id="scoreboard">
+        <span id="round-display">Round: 0</span> |
+        <span id="score-display">Score: 0</span>
+      </div>
+    </div>
+
+    <div class="set" role="group" aria-label="Drum pads">
+      <button class="w drum" aria-label="Crash Drum" tabindex="0">w</button>
+      <button class="a drum" aria-label="Snare Drum" tabindex="0">a</button>
+      <button class="s drum" aria-label="Kick Drum" tabindex="0">s</button>
+      <button class="d drum" aria-label="Tom 1 Drum" tabindex="0">d</button>
+      <button class="f drum" aria-label="Tom 2 Drum" tabindex="0">f</button>
+      <button class="g drum" aria-label="Hi-hat" tabindex="0">g</button>
+      <button class="h drum" aria-label="Ride Cymbal" tabindex="0">h</button>
+    </div>
+  </main>
+
+  <footer id="footer">
+    Made with ❤️ by Kwadwo.
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
